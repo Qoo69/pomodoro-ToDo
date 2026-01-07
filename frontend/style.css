@@ -1,0 +1,158 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  width: 360px;
+  padding: 20px 25px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.section {
+  margin-top: 15px;
+}
+
+label {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 6px 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 48%;
+  padding: 8px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#startBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+#stopBtn {
+  background: #f44336;
+  color: white;
+}
+
+#time {
+  text-align: center;
+  font-size: 2.2rem;
+  margin: 10px 0;
+}
+
+#currentTask {
+  text-align: center;
+  font-weight: bold;
+}
+
+ul {
+  padding-left: 16px;
+}
+
+li {
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+#taskList li {
+  padding: 8px 10px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin: 6px 0;
+}
+
+#taskList li:hover {
+  background: #f3f6ff;
+}
+
+.task-selected {
+  border-color: #6b8cff !important;
+  background: #eef2ff !important;
+}
+
+.task-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.small-btn {
+  width: auto;
+  padding: 6px 8px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  background: #e9eef7;
+  color: #333;
+}
+
+.small-btn:hover {
+  filter: brightness(0.97);
+}
+
+.tab-selected {
+  background: #eef2ff !important;
+  border: 1px solid #6b8cff !important;
+}
+
+.progress-wrap {
+  background: #eee;
+  border-radius: 999px;
+  overflow: hidden;
+  height: 10px;
+  margin: 10px 0 6px;
+}
+
+.progress-bar {
+  height: 10px;
+  width: 100%;
+  background: #6b8cff;
+  transition: width 0.2s linear;
+}
+
+.mode-label {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.toast{
+  text-align:center;
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background:#f3f6ff;
+  color:#333;
+  font-size:0.9rem;
+  display:none;
+}
+.toast.show{ display:block; }

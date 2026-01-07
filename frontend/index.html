@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pomodoro</h1>
+
+    <!-- タスク追加 -->
+    <div class="section">
+      <label>タスク追加</label>
+      <div style="display:flex; gap:8px;">
+        <input type="text" id="newTaskInput" placeholder="例：レポート作成">
+        <button id="addTaskBtn" style="width:110px;">追加</button>
+      </div>
+      <div id="addTaskMsg" style="font-size:0.85rem; color:#666; margin-top:6px;"></div>
+    </div>
+
+    <div class="section" style="display:flex; gap:8px;">
+      <button id="tabActive" class="small-btn">未完了</button>
+      <button id="tabDone" class="small-btn">完了済み</button>
+    </div>
+
+
+    <!-- タスク一覧 -->
+    <div class="section">
+      <h3>タスク一覧（クリックで選択） <span id="taskCount" style="color:#666; font-weight:normal;"></span></h3>
+      <ul id="taskList"></ul>
+    </div>
+
+    <!-- 現在のタスク -->
+    <div class="section">
+      <div id="currentTask">未選択</div>
+      <div id="currentTaskTime" style="text-align:center; color:#555; margin-top:6px;">
+  合計作業時間：0 分
+</div>
+    </div>
+
+    <h2 id="time">25:00</h2>
+
+    <div class="progress-wrap">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <div id="modeLabel" class="mode-label">作業中</div>
+    <div id="toast" class="toast"></div>
+
+
+    <div class="section">
+      <label>作業時間（分）</label>
+      <input type="number" id="workInput" value="25" min="1">
+    </div>
+
+    <div class="section">
+      <label>休憩時間（分）</label>
+      <input type="number" id="breakInput" value="5" min="1">
+    </div>
+
+    <div style="display:flex; justify-content:space-between;">
+      <button id="startBtn">スタート</button>
+      <button id="stopBtn">ストップ</button>
+    </div>
+
+    <div class="section">
+      <h3>今日の実績</h3>
+      <ul id="log"></ul>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>
