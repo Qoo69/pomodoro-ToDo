@@ -1,5 +1,10 @@
 # Pomodoro ToDo (FastAPI + Vanilla JS)
 
+## Screenshot
+
+![Pomodoro ToDo Screenshot](docs/screenshot.png)
+
+
 タスク管理（未完了 / 完了済み）とポモドーロタイマーを組み合わせたWebアプリです。  
 タスクごとに作業時間を記録し、「今日の実績」をDB集計して表示します。
 
